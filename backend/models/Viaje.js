@@ -1,13 +1,13 @@
 // backend/models/Viaje.js
-const db = require('../config/db');
+const db = require('../config/db');// Modelo para interactuar con la tabla de viajes en la base de datos MySQL
 
-const Viaje = {
+const Viaje = {// Método para obtener todos los viajes
     obtenerTodos: async () => {
         const [rows] = await db.query('SELECT * FROM viajes');
         return rows;
     },
     // NUEVO MÉTODO PARA INSERTAR
-    crear: async (nuevoViaje) => {
+    crear: async (nuevoViaje) => {// Desestructuramos los datos del nuevo viaje
         const { destino, descripcion, precio, dias, imagen_url } = nuevoViaje;
         const [result] = await db.query(
             'INSERT INTO viajes (destino, descripcion, precio, dias, imagen_url) VALUES (?, ?, ?, ?, ?)',
@@ -15,7 +15,7 @@ const Viaje = {
         );
         return result;
     },
-    borrar: async (id) => {
+    borrar: async (id) => {// Método para borrar un viaje por su ID
         const [result] = await db.query('DELETE FROM viajes WHERE id = ?', [id]);
         return result;
     },

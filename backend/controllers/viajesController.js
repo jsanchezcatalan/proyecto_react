@@ -1,5 +1,5 @@
 // backend/controllers/viajesController.js
-const Viaje = require('../models/Viaje');
+const Viaje = require('../models/Viaje');// Controlador para manejar la lógica de los viajes (CRUD)
 
 const obtenerViajes = async (req, res) => {
     try {
@@ -68,7 +68,7 @@ const actualizarViaje = async (req, res) => {
     }
 };
 
-module.exports = {
+module.exports = {// Exportamos todas las funciones para que puedan ser usadas en las rutas
     obtenerViajes,
     crearViaje,
     borrarViaje,

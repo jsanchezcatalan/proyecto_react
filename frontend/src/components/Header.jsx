@@ -11,7 +11,7 @@ function Header() {
     window.location.href = '/'; // Recargamos y vamos al inicio
   };
 
-  return (
+  return (// Componente de encabezado que muestra el nombre del sitio y el estado de autenticación del usuario
     <header style={{ background: '#0056b3', color: 'white', padding: '15px 20px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
       <h1 style={{ margin: 0, fontSize: '1.5rem' }}>✈️ Agencia ViajesFull</h1>
       <nav>

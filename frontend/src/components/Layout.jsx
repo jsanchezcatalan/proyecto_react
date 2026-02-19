@@ -1,10 +1,10 @@
 // frontend/src/components/Layout.jsx
 import React from 'react';
-import Header from './Header';
-import Footer from './Footer';
-import Sidebar from './Sidebar';
+import Header from './Header';// Componente de diseño general que incluye el encabezado, el pie de página y un menú lateral. El contenido específico de cada página se inyecta a través de {children}.
+import Footer from './Footer';// Importamos el menú lateral
+import Sidebar from './Sidebar';//Importamos el menú lateral
 
-function Layout({ children }) {
+function Layout({ children }) {// Componente de diseño general que incluye el encabezado, el pie de página y un menú lateral. El contenido específico de cada página se inyecta a través de {children}.
   return (
     <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
       <Header />

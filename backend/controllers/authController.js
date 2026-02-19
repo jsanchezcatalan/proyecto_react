@@ -1,5 +1,5 @@
 // backend/controllers/authController.js
-const Usuario = require('../models/Usuario');
+const Usuario = require('../models/Usuario');// Controlador para manejar la lógica de autenticación (login)
 
 const login = async (req, res) => {
     try {

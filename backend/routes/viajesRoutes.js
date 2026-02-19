@@ -1,14 +1,14 @@
 // backend/routes/viajesRoutes.js
-const express = require('express');
-const router = express.Router();
-const viajesController = require('../controllers/viajesController');
+const express = require('express');// Rutas relacionadas con los viajes (CRUD)
+const router = express.Router();// Importamos el controlador de viajes
+const viajesController = require('../controllers/viajesController');// Ruta GET para obtener todos los viajes (http://localhost:3001/api/viajes)
 
 router.get('/', viajesController.obtenerViajes);
 
-// NUEVA RUTA POST
+// RUTA POST
 router.post('/', viajesController.crearViaje);
 
-// NUEVA RUTA DELETE (Ejemplo: http://localhost:3001/api/viajes/5)
+// RUTA DELETE (Ejemplo: http://localhost:3001/api/viajes/5)
 router.delete('/:id', viajesController.borrarViaje);
 
 // Ruta GET para obtener un solo viaje para el formulario de edición

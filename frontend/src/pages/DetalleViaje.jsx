@@ -1,7 +1,7 @@
 // frontend/src/pages/DetalleViaje.jsx
-import React, { useState, useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
-import { obtenerViajePorId } from '../services/viajesService';
+import React, { useState, useEffect } from 'react';// Página de detalles de un viaje específico. Muestra información detallada sobre un viaje seleccionado, incluyendo su destino, descripción, duración y precio. También incluye un botón para reservar el viaje (aunque la funcionalidad de reserva aún no está implementada).
+import { useParams, useNavigate } from 'react-router-dom';// Importamos useParams para obtener el ID del viaje desde la URL y useNavigate para poder redirigir al usuario si ocurre un error al cargar los detalles del viaje.
+import { obtenerViajePorId } from '../services/viajesService';// Importamos la función que hace la llamada a la API para obtener los detalles de un viaje específico por su ID
 
 function DetalleViaje() {
   const { id } = useParams(); // Sacamos el ID de la URL

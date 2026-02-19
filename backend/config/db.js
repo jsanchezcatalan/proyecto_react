@@ -1,5 +1,5 @@
-const mysql = require('mysql2');
-require('dotenv').config();
+const mysql = require('mysql2');// Cargamos las variables de entorno desde el archivo .env
+require('dotenv').config();// Configuración de la conexión a la base de datos MySQL usando variables de entorno
 
 // Creamos un pool de conexiones para mejorar el rendimiento
 const pool = mysql.createPool({

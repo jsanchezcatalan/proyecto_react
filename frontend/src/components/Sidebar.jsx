@@ -1,12 +1,12 @@
 // frontend/src/components/Sidebar.jsx
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';// Componente de menú lateral que muestra enlaces a las diferentes secciones del sitio. Algunos enlaces solo se muestran si el usuario está autenticado (basado en la presencia de un usuario en localStorage).
 
-function Sidebar() {
+function Sidebar() {// Componente de menú lateral que muestra enlaces a las diferentes secciones del sitio. Algunos enlaces solo se muestran si el usuario está autenticado (basado en la presencia de un usuario en localStorage).
   const usuarioLocal = localStorage.getItem('usuario');
   const estaLogueado = usuarioLocal !== null;
 
-  return (
+  return (// El menú lateral se muestra en todas las páginas, pero algunos enlaces solo aparecen si el usuario está logueado. Utilizamos Link de react-router-dom para la navegación sin recargar la página.
     <aside style={{ width: '200px', background: '#f4f4f4', padding: '20px', borderRight: '1px solid #ddd' }}>
       <h3 style={{ marginTop: 0 }}>Menú</h3>
       <ul style={{ listStyleType: 'none', padding: 0 }}>
